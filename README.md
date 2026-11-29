@@ -2,7 +2,7 @@
 
 Individual project for *Advanced Mathematics* (VUB). Author: **Ergita**
 
-**Website:** [WEBSITE_URL — add after publishing with GitHub Pages]
+**Website:** https://pinksafari8-star.github.io/Albania-economic-growth/
 
 ## Research question
 > Has foreign direct investment contributed to Albania's economic growth, and has this growth translated into improved living standards for ordinary citizens?
